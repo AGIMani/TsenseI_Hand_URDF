@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "model": "A3.2",
+  "release": "v1.2-24149",
+  "archive": "A3.2-models-v1.2-24149.zip",
+  "palm_frame": "palm_link",
+  "palm_origin": "wrist_flange_mounting_face_center",
+  "wrist_landmark": {
+    "id": 0,
+    "xyz_m": [
+      0,
+      0,
+      0
+    ]
+  },
+  "models": [
+    {
+      "version": "v1.2",
+      "side": "left",
+      "format": "urdf",
+      "model": "shell/A3.2_v1.2/urdf/left/urdf/hand.urdf",
+      "model_sha256": "4e67112ba96ad6211caa06f4a5cf35b32fe3d7770b85bc5ac8047f7c6ec728ae",
+      "landmarks": "shell/A3.2_v1.2/urdf/retarget/left.yaml",
+      "landmarks_sha256": "1dcc09c7c906b92ad2f0d0034ee423f528676339056c51abbe971b2abf7ec481",
+      "landmark_count": 21,
+      "mesh_references": 50
+    },
+    {
+      "version": "v1.2",
+      "side": "left",
+      "format": "mjcf",
+      "model": "shell/A3.2_v1.2/mjcf/left/hand.xml",
+      "model_sha256": "ec6e5429de94851bdb7d5ab37ef446fd653e06036c2437123c90257a8cadfb64",
+      "landmarks": "shell/A3.2_v1.2/mjcf/retarget/left.yaml",
+      "landmarks_sha256": "c7a5099622733388c8c7f4ca80b267c2772caca8e4888e7ffa0883733ef3de22",
+      "landmark_count": 21,
+      "mesh_references": 95
+    },
+    {
+      "version": "v1.1",
+      "side": "left",
+      "format": "mjcf",
+      "model": "shell/A3.2_v1.1_identified-24149/left_hand.xml",
+      "model_sha256": "056213156b3e219cdfa8293d4d43928073c0dd118a74230c3c190ab6b6116bb1",
+      "landmarks": "shell/A3.2_v1.1_identified-24149/retarget/left.yaml",
+      "landmarks_sha256": "f62717071f3a29a14d3ce5fbc306bc33139cbe3701542d0d535b3e12a8c37ada",
+      "landmark_count": 21,
+      "mesh_references": 64,
+      "identification": "24149"
+    },
+    {
+      "version": "v1.2",
+      "side": "right",
+      "format": "urdf",
+      "model": "shell/A3.2_v1.2/urdf/right/urdf/hand.urdf",
+      "model_sha256": "f9f95a7fbfebe879113e0f9705628cd5748e2ddb755a1fd8aa2007a164627e72",
+      "landmarks": "shell/A3.2_v1.2/urdf/retarget/right.yaml",
+      "landmarks_sha256": "fe9c80330513fcf1cc9348d6dc54c84c380e5373878315d8fb4fbed89f21fdca",
+      "landmark_count": 21,
+      "mesh_references": 50
+    },
+    {
+      "version": "v1.2",
+      "side": "right",
+      "format": "mjcf",
+      "model": "shell/A3.2_v1.2/mjcf/right/hand.xml",
+      "model_sha256": "0b8a3aabe4c7e9558fc26ccabcc0ffdae022505fe3161b3130260f2f870a6288",
+      "landmarks": "shell/A3.2_v1.2/mjcf/retarget/right.yaml",
+      "landmarks_sha256": "56a813753cbddb8bb942da28ee283250ba543a681fc83d80567df7420a69c5e4",
+      "landmark_count": 21,
+      "mesh_references": 95
+    },
+    {
+      "version": "v1.1",
+      "side": "right",
+      "format": "mjcf",
+      "model": "shell/A3.2_v1.1_identified-24149/right_hand.xml",
+      "model_sha256": "096baa22d5c27122dd804802a440787980943ef901a8a6023572f7a39fe15152",
+      "landmarks": "shell/A3.2_v1.1_identified-24149/retarget/right.yaml",
+      "landmarks_sha256": "ee2472af005e4d807f94b04a3d93d0e830acc57e0d4e1584019ce7209232006e",
+      "landmark_count": 21,
+      "mesh_references": 64,
+      "identification": "24149"
+    }
+  ]
+}
