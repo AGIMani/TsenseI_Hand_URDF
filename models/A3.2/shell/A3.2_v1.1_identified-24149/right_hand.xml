@@ -1,0 +1,488 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="DXA3.2 right 1202(1) corrected (mirrored)">
+  <!-- Generated from left_hand.xml by reflecting local Y. Not vendor right-hand CAD. -->
+  <!-- Collision layers: physical hand and ordinary scene objects use bit 0. Bit 30 is reserved for the RobotViewer surface overlay. Keep external contype masks clear of bit 30. -->
+  <compiler angle="radian" inertiafromgeom="false" fusestatic="false" balanceinertia="false" />
+  <option timestep=".00025" integrator="implicitfast" iterations="80" tolerance="1e-10" />
+  <size memory="96M" />
+  <visual>
+    <global offwidth="960" offheight="720" />
+    <headlight ambient=".36 .36 .36" diffuse=".59 .59 .59" specular=".22 .22 .22" />
+    <rgba haze=".16 .18 .20 1" />
+  </visual>
+  <default>
+    <geom friction=".7 .005 .0001" condim="3" />
+    <default class="mp_right_collision">
+      <geom type="mesh" contype="1" conaffinity="1" group="2" />
+    </default>
+  </default>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1=".12 .15 .18" rgb2=".075 .09 .105" width="64" height="384" />
+    <material name="shell" rgba="0.692071057 0.655930683 0.570481595 1" specular="0.28" shininess="0.3438" />
+    <material name="rubber" rgba="0.0683848542 0.0732389559 0.0683848542 1" specular="0.035" shininess="0.0781" />
+    <material name="metal" rgba="0.318546778 0.330343713 0.306999319 1" specular="0.3" shininess="0.4297" />
+    <mesh name="palm_pad_surface" file="meshes/right/visual/right_palm_pad_surface.obj" inertia="shell" />
+    <mesh name="palm_front_cover_surface" file="meshes/right/visual/right_palm_front_cover_surface.obj" inertia="shell" />
+    <mesh name="palm_back_cover_surface" file="meshes/right/visual/right_palm_back_cover_surface.obj" inertia="shell" />
+    <mesh name="palm_collision_surface" file="meshes/right/collision/right_palm_collision_surface.stl" inertia="shell" />
+    <mesh name="thumb_base_proximal_carrier_collision_surface" file="meshes/right/collision/right_thumb_base_proximal_carrier_collision_surface.stl" inertia="shell" />
+    <mesh name="thumb_knuckle_cover_surface" file="meshes/right/visual/right_thumb_knuckle_cover_surface.obj" inertia="shell" />
+    <mesh name="thumb_knuckle_pad_surface" file="meshes/right/visual/right_thumb_knuckle_pad_surface.obj" inertia="shell" />
+    <mesh name="thumb_metacarpal_stator_case_skin" file="meshes/right/visual/right_thumb_metacarpal_stator_case_skin.obj" inertia="shell" />
+    <mesh name="thumb_metacarpal_collision_surface" file="meshes/right/collision/right_thumb_metacarpal_collision_surface.stl" inertia="shell" />
+    <mesh name="interphalangeal_cover_surface" file="meshes/right/visual/right_interphalangeal_cover_surface.obj" inertia="shell" />
+    <mesh name="thumb_interphalangeal_pad_surface" file="meshes/right/visual/right_thumb_interphalangeal_pad_surface.obj" inertia="shell" />
+    <mesh name="thumb_proximal_phalanx_stator_case_skin" file="meshes/right/visual/right_thumb_proximal_phalanx_stator_case_skin.obj" inertia="shell" />
+    <mesh name="thumb_proximal_phalanx_collision_surface" file="meshes/right/collision/right_thumb_proximal_phalanx_collision_surface.stl" inertia="shell" />
+    <mesh name="fingertip_pad_surface" file="meshes/right/visual/right_fingertip_pad_surface.obj" inertia="shell" />
+    <mesh name="fingertip_cover_surface" file="meshes/right/visual/right_fingertip_cover_surface.obj" inertia="shell" />
+    <mesh name="thumb_distal_phalanx_collision_surface" file="meshes/right/collision/right_thumb_distal_phalanx_collision_surface.stl" inertia="shell" />
+    <mesh name="thumb_ip_slider_collision_surface" file="meshes/right/collision/right_thumb_ip_slider_collision_surface.stl" inertia="shell" />
+    <mesh name="thumb_ip_connecting_rod_collision_surface" file="meshes/right/collision/right_thumb_ip_connecting_rod_collision_surface.stl" inertia="shell" />
+    <mesh name="thumb_mcp_slider_collision_surface" file="meshes/right/collision/right_thumb_mcp_slider_collision_surface.stl" inertia="shell" />
+    <mesh name="thumb_mcp_connecting_rod_collision_surface" file="meshes/right/collision/right_thumb_mcp_connecting_rod_collision_surface.stl" inertia="shell" />
+    <mesh name="finger_knuckle_cover_surface" file="meshes/right/visual/right_finger_knuckle_cover_surface.obj" inertia="shell" />
+    <mesh name="index_mcp_flexion_carrier_collision_surface" file="meshes/right/collision/right_index_mcp_flexion_carrier_collision_surface.stl" inertia="shell" />
+    <mesh name="proximal_finger_cover_surface" file="meshes/right/visual/right_proximal_finger_cover_surface.obj" inertia="shell" />
+    <mesh name="proximal_finger_pad_surface" file="meshes/right/visual/right_proximal_finger_pad_surface.obj" inertia="shell" />
+    <mesh name="index_proximal_phalanx_stator_case_skin" file="meshes/right/visual/right_index_proximal_phalanx_stator_case_skin.obj" inertia="shell" />
+    <mesh name="index_proximal_phalanx_collision_surface" file="meshes/right/collision/right_index_proximal_phalanx_collision_surface.stl" inertia="shell" />
+    <mesh name="index_middle_phalanx_collision_surface" file="meshes/right/collision/right_index_middle_phalanx_collision_surface.stl" inertia="shell" />
+    <mesh name="index_distal_phalanx_collision_surface" file="meshes/right/collision/right_index_distal_phalanx_collision_surface.stl" inertia="shell" />
+    <mesh name="index_dip_slider_collision_surface" file="meshes/right/collision/right_index_dip_slider_collision_surface.stl" inertia="shell" />
+    <mesh name="index_dip_connecting_rod_collision_surface" file="meshes/right/collision/right_index_dip_connecting_rod_collision_surface.stl" inertia="shell" />
+    <mesh name="index_pip_slider_collision_surface" file="meshes/right/collision/right_index_pip_slider_collision_surface.stl" inertia="shell" />
+    <mesh name="index_pip_connecting_rod_collision_surface" file="meshes/right/collision/right_index_pip_connecting_rod_collision_surface.stl" inertia="shell" />
+    <mesh name="index_mcp_slider_collision_surface" file="meshes/right/collision/right_index_mcp_slider_collision_surface.stl" inertia="shell" />
+    <mesh name="index_mcp_connecting_rod_collision_surface" file="meshes/right/collision/right_index_mcp_connecting_rod_collision_surface.stl" inertia="shell" />
+    <mesh name="middle_mcp_flexion_carrier_collision_surface" file="meshes/right/collision/right_middle_mcp_flexion_carrier_collision_surface.stl" inertia="shell" />
+    <mesh name="middle_proximal_phalanx_collision_surface" file="meshes/right/collision/right_middle_proximal_phalanx_collision_surface.stl" inertia="shell" />
+    <mesh name="middle_middle_phalanx_collision_surface" file="meshes/right/collision/right_middle_middle_phalanx_collision_surface.stl" inertia="shell" />
+    <mesh name="middle_distal_phalanx_collision_surface" file="meshes/right/collision/right_middle_distal_phalanx_collision_surface.stl" inertia="shell" />
+    <mesh name="middle_dip_slider_collision_surface" file="meshes/right/collision/right_middle_dip_slider_collision_surface.stl" inertia="shell" />
+    <mesh name="middle_dip_connecting_rod_collision_surface" file="meshes/right/collision/right_middle_dip_connecting_rod_collision_surface.stl" inertia="shell" />
+    <mesh name="middle_pip_slider_collision_surface" file="meshes/right/collision/right_middle_pip_slider_collision_surface.stl" inertia="shell" />
+    <mesh name="middle_pip_connecting_rod_collision_surface" file="meshes/right/collision/right_middle_pip_connecting_rod_collision_surface.stl" inertia="shell" />
+    <mesh name="middle_mcp_slider_collision_surface" file="meshes/right/collision/right_middle_mcp_slider_collision_surface.stl" inertia="shell" />
+    <mesh name="middle_mcp_connecting_rod_collision_surface" file="meshes/right/collision/right_middle_mcp_connecting_rod_collision_surface.stl" inertia="shell" />
+    <mesh name="ring_mcp_flexion_carrier_collision_surface" file="meshes/right/collision/right_ring_mcp_flexion_carrier_collision_surface.stl" inertia="shell" />
+    <mesh name="ring_proximal_phalanx_collision_surface" file="meshes/right/collision/right_ring_proximal_phalanx_collision_surface.stl" inertia="shell" />
+    <mesh name="ring_middle_phalanx_collision_surface" file="meshes/right/collision/right_ring_middle_phalanx_collision_surface.stl" inertia="shell" />
+    <mesh name="ring_distal_phalanx_collision_surface" file="meshes/right/collision/right_ring_distal_phalanx_collision_surface.stl" inertia="shell" />
+    <mesh name="ring_dip_slider_collision_surface" file="meshes/right/collision/right_ring_dip_slider_collision_surface.stl" inertia="shell" />
+    <mesh name="ring_dip_connecting_rod_collision_surface" file="meshes/right/collision/right_ring_dip_connecting_rod_collision_surface.stl" inertia="shell" />
+    <mesh name="ring_pip_slider_collision_surface" file="meshes/right/collision/right_ring_pip_slider_collision_surface.stl" inertia="shell" />
+    <mesh name="ring_pip_connecting_rod_collision_surface" file="meshes/right/collision/right_ring_pip_connecting_rod_collision_surface.stl" inertia="shell" />
+    <mesh name="ring_mcp_slider_collision_surface" file="meshes/right/collision/right_ring_mcp_slider_collision_surface.stl" inertia="shell" />
+    <mesh name="ring_mcp_connecting_rod_collision_surface" file="meshes/right/collision/right_ring_mcp_connecting_rod_collision_surface.stl" inertia="shell" />
+    <mesh name="little_mcp_flexion_carrier_collision_surface" file="meshes/right/collision/right_little_mcp_flexion_carrier_collision_surface.stl" inertia="shell" />
+    <mesh name="little_proximal_phalanx_collision_surface" file="meshes/right/collision/right_little_proximal_phalanx_collision_surface.stl" inertia="shell" />
+    <mesh name="little_middle_phalanx_collision_surface" file="meshes/right/collision/right_little_middle_phalanx_collision_surface.stl" inertia="shell" />
+    <mesh name="little_distal_phalanx_collision_surface" file="meshes/right/collision/right_little_distal_phalanx_collision_surface.stl" inertia="shell" />
+    <mesh name="little_dip_slider_collision_surface" file="meshes/right/collision/right_little_dip_slider_collision_surface.stl" inertia="shell" />
+    <mesh name="little_dip_connecting_rod_collision_surface" file="meshes/right/collision/right_little_dip_connecting_rod_collision_surface.stl" inertia="shell" />
+    <mesh name="little_pip_slider_collision_surface" file="meshes/right/collision/right_little_pip_slider_collision_surface.stl" inertia="shell" />
+    <mesh name="little_pip_connecting_rod_collision_surface" file="meshes/right/collision/right_little_pip_connecting_rod_collision_surface.stl" inertia="shell" />
+    <mesh name="little_mcp_slider_collision_surface" file="meshes/right/collision/right_little_mcp_slider_collision_surface.stl" inertia="shell" />
+    <mesh name="little_mcp_connecting_rod_collision_surface" file="meshes/right/collision/right_little_mcp_connecting_rod_collision_surface.stl" inertia="shell" />
+  </asset>
+  <worldbody>
+    <light pos=".2 .3 .5" dir="-.2 -.3 -.5" diffuse=".38 .37 .35" specular=".20 .20 .20" />
+    <body name="palm_link">
+      <inertial pos="0.00038402278315149974 -0.0019914398838827303 0.0571083197345615" mass="0.403447884647118" fullinertia="0.000424025969532001 0.000218237520465285 0.000289449038843016 -7.88294388436668e-06 4.11377399551849e-06 -1.67257700034894e-06" />
+      <geom name="palm_link_rubber" mesh="palm_pad_surface" material="rubber" pos="0.016900000018849715 0.0055000396253172693 0.093138002636439496" quat="0.499999999999999 -0.499999999999993 0.500000000000007 -0.500000000000001" class="mp_right_collision" />
+      <geom name="palm_front_cover" mesh="palm_front_cover_surface" material="shell" pos="0.014599655631944961 -0.039010988800471401 0.069508299201908902" quat="0.0430813906863211 -0.708318640090275 0.703277340071218 0.0427747684920408" class="mp_right_collision" />
+      <geom name="palm_back_cover" mesh="palm_back_cover_surface" material="shell" pos="0.01459965563194696 -0.039061420902971405 0.069514358989659006" quat="0.0430813906863229 -0.708318640090274 0.70327734007122 0.042774768492039" class="mp_right_collision" />
+      <geom name="palm_collision_surface" type="mesh" mesh="palm_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" pos="0.017100000000000001 0.0054999999999999997 0.093138006984000002" />
+      <body name="thumb" pos="0.017100000000000001 0.0054999999999999997 0.093138006984000002">
+        <body name="thumb_base_proximal_carrier_link" pos="-0.00611155902899061 0.0171949119648416 -0.0530770322389469" quat="-0.508604162172579 0.204216443837593 -0.00148273173901895 -0.836430063898738">
+          <joint name="thumb_base_proximal_rotation_joint" actuatorfrcrange="-0.344 0.344" type="hinge" axis="0 0 -1" range="0.0 2.2689280275926285" limited="true" armature="0.000280442" frictionloss="0.0" />
+          <geom name="thumb_base_proximal_carrier_collision_surface" type="mesh" mesh="thumb_base_proximal_carrier_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+          <body name="thumb_metacarpal_link" pos="0.023191275535892 -0.00030420816075325 -0.012300064175523" quat="0.392108206014021 -0.563497653068457 -0.427165535812929 -0.588431096031184">
+            <joint name="thumb_base_distal_rotation_joint" actuatorfrcrange="-0.344 0.344" type="hinge" axis="0 0 1" range="0.0 1.7453292519943295" limited="true" armature="0.000280442" frictionloss="0.005929883773719409" />
+            <geom name="thumb_metacarpal_link_shell" mesh="thumb_knuckle_cover_surface" material="shell" pos="0.0636432397771104 -0.0400880752803485 0.0248519861647667" quat="-0.168301065462702 -0.762401039516472 0.585084637437778 -0.219306573870064" class="mp_right_collision" />
+            <geom name="thumb_metacarpal_link_rubber" mesh="thumb_knuckle_pad_surface" material="rubber" pos="0.0566390957626798 -0.043533983951167 0.0135268832715581" quat="-0.168301065462702 -0.762401039516472 0.585084637437778 -0.219306573870064" class="mp_right_collision" />
+            <geom name="thumb_metacarpal_stator_case_skin" mesh="thumb_metacarpal_stator_case_skin" material="metal" pos="0 0 0" quat="1 0 0 0" class="mp_right_collision" />
+            <geom name="thumb_metacarpal_collision_surface" type="mesh" mesh="thumb_metacarpal_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+            <body name="thumb_proximal_phalanx_link" pos="0.053954652049451 -0.002388435612516 -0.008732247738541" quat="-0.336254380573641 -0.295303649388995 0.383569846181332 -0.807838424007554">
+              <joint name="thumb_mcp_flexion_extension_joint" actuatorfrcrange="-0.6 0.6" type="hinge" axis="0 0 -1" range="0 1.5707963267949" limited="true" frictionloss="0.02570927202006228" />
+              <geom name="thumb_proximal_phalanx_link_shell" mesh="interphalangeal_cover_surface" material="shell" pos="0.0072451934674904 -0.0041508639605329 -0.0142716959937896" quat="-0.68331688117898 0.181873692148782 0.683316881178982 0.181873692148783" class="mp_right_collision" />
+              <geom name="thumb_proximal_phalanx_link_rubber" mesh="thumb_interphalangeal_pad_surface" material="rubber" pos="-0.010129851323988 -0.01436212634433 0.063725148007246" quat="-0.683316881178983 0.181873692148772 0.683316881178985 0.181873692148772" class="mp_right_collision" />
+              <geom name="thumb_proximal_phalanx_stator_case_skin" mesh="thumb_proximal_phalanx_stator_case_skin" material="metal" pos="0 0 0" quat="1 0 0 0" class="mp_right_collision" />
+              <geom name="thumb_proximal_phalanx_collision_surface" type="mesh" mesh="thumb_proximal_phalanx_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              <body name="thumb_distal_phalanx_link" pos="-0.0090202505832335 -0.024796876404412 0.0079706142472493" quat="0.998834130346976 -5.00963764951307e-15 2.35400350667791e-15 -0.0482740101296692">
+                <joint name="thumb_ip_flexion_extension_joint" actuatorfrcrange="-0.33 0.33" type="hinge" axis="0 0 -1" range="0 1.5707963267949" limited="true" frictionloss="0.0015182051586729178" />
+                <inertial pos="0.00064111694396064 -0.0113437783571277 -0.0222488269236416" mass="0.00428751256796845" fullinertia="2.41781749624521e-07 2.04195678405766e-07 3.0880902378778e-07 -5.13301898020844e-08 1.5061260705847e-10 1.85558497823274e-10" />
+                <geom name="thumb_distal_phalanx_link_rubber" mesh="fingertip_pad_surface" material="rubber" pos="0.00242850615318909 -0.014643102465153 -0.0222423102410385" quat="-0.148675205086599 -0.148675205086603 -0.691299995220929 -0.69129999522093" class="mp_right_collision" />
+                <geom name="thumb_distal_phalanx_link_shell" mesh="fingertip_cover_surface" material="shell" pos="0.00242850615318909 -0.014643102465153 -0.0222423102410385" quat="-0.148675205086599 -0.148675205086603 -0.691299995220929 -0.69129999522093" class="mp_right_collision" />
+                <geom name="thumb_distal_phalanx_collision_surface" type="mesh" mesh="thumb_distal_phalanx_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              </body>
+              <body name="thumb_ip_slider_link" pos="0.0031906123243893 -0.019576261039353 0.0079706142472491" quat="0.354573879343075 -0.611782121418729 -0.354573879343076 -0.611782121418731">
+                <joint name="thumb_ip_actuator_prismatic_joint" type="slide" axis="0 0 -1" range="0 0.012437476671698781" limited="true" />
+                <geom name="thumb_ip_slider_collision_surface" type="mesh" mesh="thumb_ip_slider_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+                <body name="thumb_ip_connecting_rod_link" pos="3.4694469519536e-18 6.9388939039072e-18 3.4694469519536e-18" quat="0.707106778993957 -5.56847551615447e-05 0.707106778993956 -5.56847551616002e-05">
+                  <joint name="thumb_ip_connecting_rod_pin_joint" type="hinge" axis="0 0 -1" range="-0.02863776861030644 0.7719887060668439" limited="true" />
+                  <inertial pos="0.00609033551721181 8.44455817164167e-13 -0.0222678937384" mass="0.001155" fullinertia="4.91829460512513e-09 1.44853753062733e-08 1.25152360425964e-08 8.70068165149273e-15 7.41580178665044e-11 -1.13436594586739e-18" />
+                  <geom name="thumb_ip_connecting_rod_collision_surface" type="mesh" mesh="thumb_ip_connecting_rod_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+                </body>
+                <inertial pos="-0.0222370308521143 -1.85870123274614e-08 0.00734326544856827" mass="0.005544" fullinertia="1.06002335795071e-07 1.0728590017678e-07 4.82021238834671e-08 -6.707744822282e-16 2.12536261056273e-10 5.70554607945255e-13" />
+              </body>
+              <inertial pos="0.00294734242250597 -0.0160189834286034 -0.0142793571678822" mass="0.0269602830555837" fullinertia="2.03850832002492e-06 1.67028347603666e-06 2.52042746066249e-06 -2.64108841618416e-07 -1.2115485918117e-09 1.60652707920263e-09" />
+            </body>
+            <body name="thumb_mcp_slider_link" pos="0.038757122567509 -0.000407897098836439 0.000586498577933315" quat="0.658105769695356 0.420092120356164 -0.568790480242649 -0.25864414915803">
+              <joint name="thumb_mcp_actuator_prismatic_joint" type="slide" axis="0 0 -1" range="0 0.016939021297875018" limited="true" />
+              <geom name="thumb_mcp_slider_collision_surface" type="mesh" mesh="thumb_mcp_slider_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              <body name="thumb_mcp_connecting_rod_link" pos="-3.4694469519536e-18 6.9388939039072e-18 -2.0328790734103e-18" quat="0.706548446696129 -0.0280943494547818 0.706548446696129 -0.0280943494547818">
+                <joint name="thumb_mcp_connecting_rod_pin_joint" type="hinge" axis="0 0 -1" range="-0.07429534541201119 0.6768707947519268" limited="true" />
+                <inertial pos="0.00636004840089765 -1.69913880842615e-11 -0.0142416976742376" mass="0.001049" fullinertia="3.68024420754744e-09 1.47623567437758e-08 1.30896752708065e-08 -3.7849979395699e-13 -1.20836559481053e-10 -7.91002989849867e-17" />
+                <geom name="thumb_mcp_connecting_rod_collision_surface" type="mesh" mesh="thumb_mcp_connecting_rod_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              </body>
+              <inertial pos="-0.0142577741028074 0.00144685818537598 0.00903673272499739" mass="0.009918" fullinertia="2.73831838230252e-07 2.74314571903528e-07 1.28303046815968e-07 4.3821931677348e-11 3.94876017856529e-10 -4.63250583559366e-09" />
+            </body>
+            <inertial pos="0.0276937307299014 0.00909490466734356 -0.00739731947362902" mass="0.0566953160413205" fullinertia="4.98014069780326e-06 1.43897351207026e-05 1.52712921680563e-05 -3.27145800493672e-06 -1.17112599927074e-06 -5.32643523417677e-07" />
+          </body>
+          <inertial pos="0.0182860137585204 -0.000613109657247617 -0.00863862046891687" mass="0.0450298680825527" fullinertia="3.67788559331259e-06 7.23028720159201e-06 6.39761584701219e-06 1.72380335475137e-08 1.70011970386033e-06 -7.08220761117665e-08" />
+        </body>
+      </body>
+      <body name="index_finger" pos="0.017100000000000001 0.0054999999999999997 0.093138006984000002">
+        <body name="index_mcp_flexion_carrier_link" pos="-0.00350029590336783 0.0260672155570781 -0.00143077223061696" quat="0.16110678674199 0.139727543311736 0.652687361732364 -0.726993827168143">
+          <joint name="index_mcp_flexion_extension_joint" actuatorfrcrange="-0.6 0.6" type="hinge" axis="0 0 -1" range="0 1.5707963267949" limited="true" frictionloss="0.03453914982289849" />
+          <geom name="index_mcp_flexion_carrier_link_shell" mesh="finger_knuckle_cover_surface" material="shell" pos="-0.00487107234266714 0.00113254325851904 -3.21394865705926e-06" quat="0.690844559740882 -0.150777300269074 -0.690844559740877 -0.150777300269074" class="mp_right_collision" />
+          <geom name="index_mcp_flexion_carrier_collision_surface" type="mesh" mesh="index_mcp_flexion_carrier_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+          <body name="index_proximal_phalanx_link" pos="0.018196447538263 -0.019340354107076 -3.2139486641145e-06" quat="0.381885221469348 -0.381885221469349 0.595116524407874 -0.595116524407872">
+            <joint name="index_mcp_abduction_adduction_joint" actuatorfrcrange="-0.344 0.344" type="hinge" axis="0 0 -1" range="-0.3490658503988659 0.3490658503988659" limited="true" armature="0.0001167837" frictionloss="0.0051435872142496335" />
+            <geom name="index_proximal_phalanx_link_shell" mesh="proximal_finger_cover_surface" material="shell" pos="-0.00800000000000109 -3.90798504668055e-17 -0.028499999999977" quat="-1.65926643988777e-15 -0.707106781186548 0.707106781186547 -4.71431271289816e-16" class="mp_right_collision" />
+            <geom name="index_proximal_phalanx_link_rubber" mesh="proximal_finger_pad_surface" material="rubber" pos="0.0362389537708779 -0.0308936612415499 -0.0285499999999781" quat="-2.27514051187684e-15 -0.707106781186548 0.707106781186547 -1.14929329667288e-15" class="mp_right_collision" />
+            <geom name="index_proximal_phalanx_stator_case_skin" mesh="index_proximal_phalanx_stator_case_skin" material="metal" pos="0 0 0" quat="1 0 0 0" class="mp_right_collision" />
+            <geom name="index_proximal_phalanx_collision_surface" type="mesh" mesh="index_proximal_phalanx_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+            <body name="index_middle_phalanx_link" pos="0.041999999999999 -1.1102230246252e-16 -0.026999999999999" quat="-0.398310717626118 -0.398310717626121 0.584250436220774 -0.584250436220775">
+              <joint name="index_pip_flexion_extension_joint" actuatorfrcrange="-0.48 0.48" type="hinge" axis="0 0 -1" range="0 1.5707963267949" limited="true" frictionloss="0.0053556244772516234" />
+              <geom name="index_middle_phalanx_link_shell" mesh="interphalangeal_cover_surface" material="shell" pos="0.0077726212315809 -0.00305104231231066 3.06599190480483e-15" quat="-0.694775654815618 0.131479235910194 0.69477565481562 0.131479235910192" class="mp_right_collision" />
+              <geom name="index_middle_phalanx_link_rubber" mesh="thumb_interphalangeal_pad_surface" material="rubber" pos="-0.00791569147455389 -0.015649790048971 0.077996844001049" quat="-0.694775654815618 0.131479235910193 0.69477565481562 0.131479235910193" class="mp_right_collision" />
+              <geom name="index_middle_phalanx_stator_case_skin" mesh="thumb_proximal_phalanx_stator_case_skin" material="metal" pos="8.71551095182888e-14 -7.37430949637741e-15 0.0142716959938032" quat="0.997329095287162 1.41161958473717e-15 2.64852790024762e-15 0.0730388642688995" class="mp_right_collision" />
+              <geom name="index_middle_phalanx_collision_surface" type="mesh" mesh="index_middle_phalanx_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              <body name="index_distal_phalanx_link" pos="-0.0053114137217825 -0.02584644819459 -1.044303532538e-15" quat="0.997919376438113 0 0 -0.064474166372034">
+                <joint name="index_dip_flexion_extension_joint" actuatorfrcrange="-0.33 0.33" type="hinge" axis="0 0 -1" range="0 1.5707963267949" limited="true" />
+                <inertial pos="0.00264682921963359 -0.0110492820324716 -6.51668258801652e-06" mass="0.00428751256796845" fullinertia="2.58548244136399e-07 1.87429183893882e-07 3.08809023787774e-07 -4.15148935936145e-08 1.15239422575878e-10 2.09370458766176e-10" />
+                <geom name="index_distal_phalanx_link_rubber" mesh="fingertip_pad_surface" material="rubber" pos="0.00499209501504257 -0.0139784505329078 1.50954804212233e-14" quat="-0.0864105959542429 -0.0864105959542448 -0.701807102348524 -0.701807102348525" class="mp_right_collision" />
+                <geom name="index_distal_phalanx_link_shell" mesh="fingertip_cover_surface" material="shell" pos="0.00499209501504257 -0.0139784505329078 1.50954804212233e-14" quat="-0.0864105959542429 -0.0864105959542448 -0.701807102348524 -0.701807102348525" class="mp_right_collision" />
+                <geom name="index_distal_phalanx_collision_surface" type="mesh" mesh="index_distal_phalanx_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              </body>
+              <body name="index_dip_slider_link" pos="0.0060085884382482 -0.018902562478808 -1.04435445373702e-15" quat="0.398310717626117 -0.584250436220775 -0.398310717626118 -0.584250436220777">
+                <joint name="index_dip_actuator_prismatic_joint" type="slide" axis="0 0 -1" range="0 0.012437476671533063" limited="true" />
+                <geom name="index_dip_slider_collision_surface" type="mesh" mesh="index_dip_slider_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+                <body name="index_dip_connecting_rod_link" pos="3.4694469519536e-18 0 0" quat="0.707106778993957 -5.56847554797346e-05 0.707106778993956 -5.56847554797346e-05">
+                  <joint name="index_dip_connecting_rod_pin_joint" type="hinge" axis="0 0 -1" range="-0.02863776860998586 0.7719887060564542" limited="true" />
+                  <inertial pos="0.00609033551720954 5.61118169657525e-13 -2.55834973454351e-05" mass="0.001155" fullinertia="4.91829451223873e-09 1.44853753991541e-08 1.25152360425909e-08 -1.79780168767735e-16 7.41580178705688e-11 -1.15224775080242e-19" />
+                  <geom name="index_dip_connecting_rod_collision_surface" type="mesh" mesh="index_dip_connecting_rod_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+                </body>
+                <inertial pos="5.18926215326423e-06 -4.56831371727626e-08 0.00734371627279614" mass="0.005544" fullinertia="1.06007452493335e-07 1.07291829910714e-07 4.82013212126402e-08 -1.34519886655546e-15 2.12530299108997e-10 3.04770720611379e-13" />
+              </body>
+              <inertial pos="0.00524976150484059 -0.0154184290184785 -7.66117407956596e-06" mass="0.0269602830555837" fullinertia="2.10690492943436e-06 1.60190154562053e-06 2.52044213965579e-06 -1.99757527757018e-07 -1.43269318242259e-09 1.4128276609521e-09" />
+            </body>
+            <body name="index_pip_slider_link" pos="0.027832203132825 -8.70788202260896e-17 -0.01599999999992" quat="-0.499999999999998 -0.5 0.500000000000002 0.5">
+              <joint name="index_pip_actuator_prismatic_joint" type="slide" axis="0 0 -1" range="0 0.016939021298029027" limited="true" />
+              <geom name="index_pip_slider_collision_surface" type="mesh" mesh="index_pip_slider_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              <body name="index_pip_connecting_rod_link" pos="0 -1.7347234759768e-18 6.9388939039072e-18" quat="0.706548446696132 -0.0280943494547111 0.706548446696132 -0.0280943494547111">
+                <joint name="index_pip_connecting_rod_pin_joint" type="hinge" axis="0 0 -1" range="-0.07429534541152903 0.6768707947624207" limited="true" />
+                <inertial pos="0.00636004839922566 1.58165089696759e-11 2.99983195767538e-05" mass="0.001049" fullinertia="3.68016435731424e-09 1.47624365805404e-08 1.30896752573347e-08 4.03645757120797e-13 -1.20836567276253e-10 7.34130330056034e-17" />
+                <geom name="index_pip_connecting_rod_collision_surface" type="mesh" mesh="index_pip_connecting_rod_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              </body>
+              <inertial pos="1.38691548892736e-05 0.00144685647326378 0.00903692121568398" mass="0.009918" fullinertia="2.73849807183209e-07 2.74332507865681e-07 1.2830309451839e-07 4.38453962417649e-11 4.03035064866418e-10 -4.63377861290385e-09" />
+            </body>
+            <inertial pos="0.0227318141969264 3.78982471966595e-07 -0.0141154288188964" mass="0.0526082002746539" fullinertia="4.3565531383188e-06 9.78218265902393e-06 8.7501704443733e-06 7.05940570752856e-10 1.58220693519574e-06 -5.34603525711448e-10" />
+          </body>
+          <inertial pos="0.00606353857953917 -0.0115110429540292 4.17887726117532e-05" mass="0.0245951648904163" fullinertia="1.31216055311617e-06 1.43494583536603e-06 1.63644008224418e-06 1.09297426655567e-07 2.7247238190928e-09 1.91834115997388e-09" />
+        </body>
+        <body name="index_mcp_slider_link" pos="-0.0145000153074231 0.0245250771538924 -0.0147794716220492" quat="-0.0387159111299625 -0.70857066009551 0.703527566380241 -0.0384403592632307">
+          <joint name="index_mcp_actuator_prismatic_joint" type="slide" axis="0 0 -1" range="0 0.019627778914891095" limited="true" />
+          <geom name="index_mcp_slider_collision_surface" type="mesh" mesh="index_mcp_slider_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+          <body name="index_mcp_connecting_rod_link" pos="0 0 0" quat="0.7057189138831 0.0442810861165139 0.7057189138831 0.0442810861165138">
+            <joint name="index_mcp_connecting_rod_pin_joint" type="hinge" axis="0 0 -1" range="-0.15331111811556555 0.8833685965956403" limited="true" />
+            <inertial pos="0.0049359882628199 -1.45771817372655e-11 -3.75599392781587e-05" mass="0.00095" fullinertia="3.53345995077185e-09 9.69172160441831e-09 7.98226341442233e-09 4.06796337734643e-13 9.99746207613424e-11 6.13480528518295e-17" />
+            <geom name="index_mcp_connecting_rod_collision_surface" type="mesh" mesh="index_mcp_connecting_rod_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+          </body>
+          <inertial pos="-5.13007080187619e-06 0.00146792594827101 0.0155577607187734" mass="0.018344" fullinertia="1.37516723447803e-06 1.37563731635412e-06 2.38151302189041e-07 5.27015052159243e-11 8.43909409250354e-10 -7.95319678699367e-09" />
+        </body>
+      </body>
+      <body name="middle_finger" pos="0.017100000000000001 0.0054999999999999997 0.093138006984000002">
+        <body name="middle_mcp_flexion_carrier_link" pos="-0.00350029590336853 8.60686863979442e-05 -0.000999999999657004" quat="0.153243569108663 0.148309108355139 0.691378628812678 -0.690301679359716">
+          <joint name="middle_mcp_flexion_extension_joint" actuatorfrcrange="-0.6 0.6" type="hinge" axis="0 0 -1" range="0 1.5707963267949" limited="true" frictionloss="0.04831155069805926" />
+          <geom name="middle_mcp_flexion_carrier_link_shell" mesh="finger_knuckle_cover_surface" material="shell" pos="-0.00487107234266605 0.00113254325851874 -3.2139486491766e-06" quat="0.690844559740882 -0.150777300269073 -0.690844559740877 -0.150777300269074" class="mp_right_collision" />
+          <geom name="middle_mcp_flexion_carrier_collision_surface" type="mesh" mesh="middle_mcp_flexion_carrier_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+          <body name="middle_proximal_phalanx_link" pos="0.016651037339347 -0.018632041099237 -3.2139486491181e-06" quat="0.381885221469349 -0.381885221469349 0.595116524407875 -0.595116524407872">
+            <joint name="middle_mcp_abduction_adduction_joint" actuatorfrcrange="-0.344 0.344" type="hinge" axis="0 0 -1" range="-0.3490658503988659 0.3490658503988659" limited="true" armature="0.0001167837" frictionloss="0.0344" />
+            <geom name="middle_proximal_phalanx_link_shell" mesh="proximal_finger_cover_surface" material="shell" pos="-0.00800000000000184 1.60944452209932e-14 -0.0267999999999764" quat="-1.03561623283801e-14 -0.707106781186546 0.707106781186549 7.36878047194496e-15" class="mp_right_collision" />
+            <geom name="middle_proximal_phalanx_link_rubber" mesh="proximal_finger_pad_surface" material="rubber" pos="0.0362389537708775 -0.030893661241534 -0.0268499999999785" quat="-1.03561623283801e-14 -0.707106781186546 0.707106781186549 7.36878047194499e-15" class="mp_right_collision" />
+            <geom name="middle_proximal_phalanx_stator_case_skin" mesh="index_proximal_phalanx_stator_case_skin" material="metal" pos="-5.20417042793042e-17 1.60663413725348e-14 0.00170000000000029" quat="1 -2.53878341452923e-15 1.25877890822522e-14 -1.43733997915085e-15" class="mp_right_collision" />
+            <geom name="middle_proximal_phalanx_collision_surface" type="mesh" mesh="middle_proximal_phalanx_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+            <body name="middle_middle_phalanx_link" pos="0.042 -4.2758223177397e-16 -0.025299999999999" quat="-0.398310717626148 -0.39831071762615 0.584250436220754 -0.584250436220755">
+              <joint name="middle_pip_flexion_extension_joint" actuatorfrcrange="-0.48 0.48" type="hinge" axis="0 0 -1" range="0 1.5707963267949" limited="true" frictionloss="0.006217702705746459" />
+              <geom name="middle_middle_phalanx_link_rubber" mesh="thumb_interphalangeal_pad_surface" material="rubber" pos="-0.00792938911017229 -0.0156846851838351 0.0779968440010197" quat="0.694775654815622 -0.13147923591018 -0.694775654815621 -0.131479235910177" class="mp_right_collision" />
+              <geom name="middle_middle_phalanx_link_shell" mesh="interphalangeal_cover_surface" material="shell" pos="0.0077726212315299 -0.00305104231229069 -1.59997015636293e-14" quat="0.694775654815622 -0.13147923591018 -0.694775654815621 -0.131479235910177" class="mp_right_collision" />
+              <geom name="middle_middle_phalanx_stator_case_skin" mesh="thumb_proximal_phalanx_stator_case_skin" material="metal" pos="-2.76688394418301e-16 1.63584423784613e-15 0.0142716959937738" quat="0.99732909528716 -2.65933224597413e-15 1.14776830785041e-15 0.0730388642689329" class="mp_right_collision" />
+              <geom name="middle_middle_phalanx_collision_surface" type="mesh" mesh="middle_middle_phalanx_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              <body name="middle_distal_phalanx_link" pos="-0.0053114137218684 -0.02584644819458 -1.0822099509936e-15" quat="0.997919376438114 4.02786555921003e-16 5.302454260207e-16 -0.0644741663720141">
+                <joint name="middle_dip_flexion_extension_joint" actuatorfrcrange="-0.33 0.33" type="hinge" axis="0 0 -1" range="0 1.5707963267949" limited="true" />
+                <inertial pos="0.00264682921972497 -0.0110492820324709 -6.51668261731208e-06" mass="0.00428751256796845" fullinertia="2.58548244136413e-07 1.87429183893901e-07 3.08809023787799e-07 -4.15148935935944e-08 1.15239422571202e-10 2.09370458765919e-10" />
+                <geom name="middle_distal_phalanx_link_rubber" mesh="fingertip_pad_surface" material="rubber" pos="0.00499209501513537 -0.0139784505329073 -1.41691658406273e-14" quat="0.086410595954243 0.0864105959542331 0.701807102348526 0.701807102348525" class="mp_right_collision" />
+                <geom name="middle_distal_phalanx_link_shell" mesh="fingertip_cover_surface" material="shell" pos="0.00499209501513537 -0.0139784505329073 -1.41691658406273e-14" quat="0.086410595954243 0.0864105959542331 0.701807102348526 0.701807102348525" class="mp_right_collision" />
+                <geom name="middle_distal_phalanx_collision_surface" type="mesh" mesh="middle_distal_phalanx_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              </body>
+              <body name="middle_dip_slider_link" pos="0.0060085884382424 -0.018902562478806 -1.08544761441003e-15" quat="0.398310717626146 -0.584250436220755 -0.398310717626148 -0.584250436220757">
+                <joint name="middle_dip_actuator_prismatic_joint" type="slide" axis="0 0 -1" range="0 0.012437476671698037" limited="true" />
+                <geom name="middle_dip_slider_collision_surface" type="mesh" mesh="middle_dip_slider_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+                <body name="middle_dip_connecting_rod_link" pos="1.3552527156069e-20 0 0" quat="0.707106778993956 -5.56847551615447e-05 0.707106778993957 -5.56847551615447e-05">
+                  <joint name="middle_dip_connecting_rod_pin_joint" type="hinge" axis="0 0 -1" range="-0.02863776861031235 0.7719887060667728" limited="true" />
+                  <inertial pos="0.00609033551721261 9.54496147986131e-13 -2.5583497376059e-05" mass="0.001155" fullinertia="4.91829473606651e-09 1.44853751753406e-08 1.2515236042605e-08 1.35318691642686e-14 7.41580178592526e-11 -1.68893938601295e-18" />
+                  <geom name="middle_dip_connecting_rod_collision_surface" type="mesh" mesh="middle_dip_connecting_rod_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+                </body>
+                <inertial pos="-6.24326303669349e-06 -4.46335719134007e-08 0.00734359713906447" mass="0.005544" fullinertia="1.06003811552751e-07 1.07288437958679e-07 4.82020634346987e-08 1.61553062677415e-15 -2.59205222585649e-10 -7.48551999680463e-14" />
+              </body>
+              <inertial pos="0.00524966294067054 -0.0154186801146444 -7.66117410842354e-06" mass="0.0269602830555837" fullinertia="2.10682605336416e-06 1.60196574196955e-06 2.5204274599346e-06 -1.99824180340235e-07 -1.43267306701799e-09 1.41287905049923e-09" />
+            </body>
+            <body name="middle_pip_slider_link" pos="0.027832203132828 -3.99819914346238e-16 -0.014299999999999" quat="-0.499999999999998 -0.5 0.500000000000002 0.5">
+              <joint name="middle_pip_actuator_prismatic_joint" type="slide" axis="0 0 -1" range="0 0.01693902129787303" limited="true" />
+              <geom name="middle_pip_slider_collision_surface" type="mesh" mesh="middle_pip_slider_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              <body name="middle_pip_connecting_rod_link" pos="1.3552527156069e-20 -1.7347234759768e-18 0" quat="0.706548446696129 -0.0280943494547818 0.706548446696129 -0.0280943494547818">
+                <joint name="middle_pip_connecting_rod_pin_joint" type="hinge" axis="0 0 -1" range="-0.07429534541202258 0.6768707947517727" limited="true" />
+                <inertial pos="0.00636004839922518 1.58140909277048e-11 2.99983195463046e-05" mass="0.001049" fullinertia="3.68016435731424e-09 1.47624365805386e-08 1.30896752573329e-08 4.03645750758802e-13 -1.20836567276253e-10 7.34129298508476e-17" />
+                <geom name="middle_pip_connecting_rod_collision_surface" type="mesh" mesh="middle_pip_connecting_rod_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              </body>
+              <inertial pos="1.37241865301017e-05 0.00144685543785959 0.00903719887283455" mass="0.009918" fullinertia="2.73855896199575e-07 2.74338590547475e-07 1.28303085801291e-07 4.39288122401543e-11 4.0273661137752e-10 -4.6339454842169e-09" />
+            </body>
+            <inertial pos="0.0227317959132395 3.49907255759675e-07 -0.0124154286112207" mass="0.0526082002746539" fullinertia="4.35654045453867e-06 9.78217682449774e-06 8.75015193746969e-06 6.95448256444399e-10 1.58220645370232e-06 -5.35047911438768e-10" />
+          </body>
+          <inertial pos="0.00606353802645682 -0.0115110441603934 4.17887726193732e-05" mass="0.0245951648904163" fullinertia="1.31216015878877e-06 1.43494630951183e-06 1.63644016206259e-06 1.09297244630525e-07 2.72472828179657e-09 1.9183508530889e-09" />
+        </body>
+        <body name="middle_mcp_slider_link" pos="-0.0145000153074232 7.50003969594482e-06 -0.014437253932853" quat="-2.30326054618398e-15 -0.709627579877508 0.704576963771305 -2.40667753043889e-15">
+          <joint name="middle_mcp_actuator_prismatic_joint" type="slide" axis="0 0 -1" range="0 0.019627778914891827" limited="true" />
+          <geom name="middle_mcp_slider_collision_surface" type="mesh" mesh="middle_mcp_slider_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+          <body name="middle_mcp_connecting_rod_link" pos="1.3552527156069e-20 0 0" quat="0.705718913883097 0.0442810861165491 0.705718913883098 0.044281086116549">
+            <joint name="middle_mcp_connecting_rod_pin_joint" type="hinge" axis="0 0 -1" range="-0.1533111181155442 0.8833685965956272" limited="true" />
+            <inertial pos="0.00493598822847836 1.45807229618771e-11 3.11320419559214e-05" mass="0.00095" fullinertia="3.53345995076284e-09 9.69172140450266e-09 7.98226321449766e-09 4.06711447968968e-13 -9.99747652597524e-11 6.13619957955776e-17" />
+            <geom name="middle_mcp_connecting_rod_collision_surface" type="mesh" mesh="middle_mcp_connecting_rod_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+          </body>
+          <inertial pos="-5.38289821897341e-06 0.00146792414223116 0.0155581116371568" mass="0.018344" fullinertia="1.3751570799154e-06 1.37562729254486e-06 2.38151212267185e-07 5.28381997557713e-11 8.41394657885962e-10 -7.95271987179059e-09" />
+        </body>
+      </body>
+      <body name="ring_finger" pos="0.017100000000000001 0.0054999999999999997 0.093138006984000002">
+        <body name="ring_mcp_flexion_carrier_link" pos="-0.00350029590336883 -0.0239884487595319 -0.00814450385392391" quat="0.146628562739724 0.154852341548769 0.72083112590586 -0.659487152893092">
+          <joint name="ring_mcp_flexion_extension_joint" actuatorfrcrange="-0.6 0.6" type="hinge" axis="0 0 -1" range="0 1.5707963267949" limited="true" frictionloss="0.05276990039082928" />
+          <geom name="ring_mcp_flexion_carrier_link_shell" mesh="finger_knuckle_cover_surface" material="shell" pos="-0.00487107234267095 0.00113254325851806 -3.21394866449154e-06" quat="0.690844559740882 -0.150777300269074 -0.690844559740877 -0.150777300269074" class="mp_right_collision" />
+          <geom name="ring_mcp_flexion_carrier_collision_surface" type="mesh" mesh="ring_mcp_flexion_carrier_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+          <body name="ring_proximal_phalanx_link" pos="0.018196447538264 -0.019340354107076 -3.213948663993e-06" quat="0.381885221469351 -0.381885221469346 0.595116524407876 -0.59511652440787">
+            <joint name="ring_mcp_abduction_adduction_joint" actuatorfrcrange="-0.344 0.344" type="hinge" axis="0 0 -1" range="-0.3490658503988659 0.3490658503988659" limited="true" armature="0.0001167837" frictionloss="0.0" />
+            <geom name="ring_proximal_phalanx_link_shell" mesh="proximal_finger_cover_surface" material="shell" pos="-0.00800000000000126 1.52766688188422e-16 -0.0284999999999765" quat="-1.73230698464966e-15 -0.707106781186544 0.707106781186551 -4.15645355315831e-16" class="mp_right_collision" />
+            <geom name="ring_proximal_phalanx_link_rubber" mesh="proximal_finger_pad_surface" material="rubber" pos="0.036238953770877 -0.0308936612415502 -0.0285499999999776" quat="-2.34731321750831e-15 -0.707106781186544 0.707106781186551 -1.09291590834125e-15" class="mp_right_collision" />
+            <geom name="ring_proximal_phalanx_stator_case_skin" mesh="index_proximal_phalanx_stator_case_skin" material="metal" pos="-4.54497550705923e-16 8.14930398553362e-16 5.41233724504764e-16" quat="1 -1.53080355009127e-15 2.84184385746694e-16 -5.51525074079113e-15" class="mp_right_collision" />
+            <geom name="ring_proximal_phalanx_collision_surface" type="mesh" mesh="ring_proximal_phalanx_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+            <body name="ring_middle_phalanx_link" pos="0.041999999999999 1.1449174941447e-16 -0.026999999999999" quat="-0.398310717626118 -0.398310717626121 0.584250436220774 -0.584250436220775">
+              <joint name="ring_pip_flexion_extension_joint" actuatorfrcrange="-0.48 0.48" type="hinge" axis="0 0 -1" range="0 1.5707963267949" limited="true" frictionloss="0.011974543348597976" />
+              <geom name="ring_middle_phalanx_link_rubber" mesh="thumb_interphalangeal_pad_surface" material="rubber" pos="-0.0079293891101736 -0.015684685183837 0.077996844001037" quat="-0.694775654815616 0.131479235910203 0.694775654815618 0.131479235910204" class="mp_right_collision" />
+              <geom name="ring_middle_phalanx_link_shell" mesh="interphalangeal_cover_surface" material="shell" pos="0.0077726212315278 -0.00305104231229237 1.31450406115619e-15" quat="-0.694775654815613 0.131479235910214 0.694775654815616 0.131479235910215" class="mp_right_collision" />
+              <geom name="ring_middle_phalanx_stator_case_skin" mesh="thumb_proximal_phalanx_stator_case_skin" material="metal" pos="-2.63677968348475e-15 -9.55832635263221e-16 0.0142716959937872" quat="0.997329095287163 1.94886775187329e-15 2.09130815549572e-15 0.0730388642688817" class="mp_right_collision" />
+              <geom name="ring_middle_phalanx_collision_surface" type="mesh" mesh="ring_middle_phalanx_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              <body name="ring_distal_phalanx_link" pos="-0.0053114137218725 -0.02584644819458 -4.8919202022546e-16" quat="0.997919376438111 0 0 -0.064474166372059">
+                <joint name="ring_dip_flexion_extension_joint" actuatorfrcrange="-0.33 0.33" type="hinge" axis="0 0 -1" range="0 1.5707963267949" limited="true" />
+                <inertial pos="0.00264682921974143 -0.0110492820324513 -6.51668259405862e-06" mass="0.00428751256796845" fullinertia="2.58548244136406e-07 1.87429183893881e-07 3.08809023787781e-07 -4.15148935936054e-08 1.15239422576026e-10 2.09370458765453e-10" />
+                <geom name="ring_distal_phalanx_link_rubber" mesh="fingertip_pad_surface" material="rubber" pos="0.00499209501515066 -0.0139784505328874 9.02389274415327e-15" quat="-0.0864105959542253 -0.0864105959542272 -0.701807102348526 -0.701807102348527" class="mp_right_collision" />
+                <geom name="ring_distal_phalanx_link_shell" mesh="fingertip_cover_surface" material="shell" pos="0.00499209501515066 -0.0139784505328874 9.02389274415327e-15" quat="-0.0864105959542253 -0.0864105959542272 -0.701807102348526 -0.701807102348527" class="mp_right_collision" />
+                <geom name="ring_distal_phalanx_collision_surface" type="mesh" mesh="ring_distal_phalanx_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              </body>
+              <body name="ring_dip_slider_link" pos="0.0060085884383505 -0.018902562478827 -4.890852942631e-16" quat="0.398310717626117 -0.584250436220775 -0.398310717626118 -0.584250436220777">
+                <joint name="ring_dip_actuator_prismatic_joint" type="slide" axis="0 0 -1" range="0 0.012437476671819424" limited="true" />
+                <geom name="ring_dip_slider_collision_surface" type="mesh" mesh="ring_dip_slider_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+                <body name="ring_dip_connecting_rod_link" pos="0 0 0" quat="0.707106778993956 -5.56847591920984e-05 0.707106778993956 -5.56847591920984e-05">
+                  <joint name="ring_dip_connecting_rod_pin_joint" type="hinge" axis="0 0 -1" range="-0.028637768610917623 0.771988706069698" limited="true" />
+                  <inertial pos="0.00609033551720562 4.74949423615455e-13 -2.55834973608528e-05" mass="0.001155" fullinertia="4.91829451223887e-09 1.44853753991536e-08 1.25152360425902e-08 -1.79874219778789e-16 7.41580178729787e-11 -1.1476134061656e-19" />
+                  <geom name="ring_dip_connecting_rod_collision_surface" type="mesh" mesh="ring_dip_connecting_rod_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+                </body>
+                <inertial pos="6.16051740294969e-06 -4.67315165607005e-08 0.00734354358393712" mass="0.005544" fullinertia="1.06004823640265e-07 1.07289456037429e-07 4.82020694266773e-08 -1.62744904329644e-15 2.61153253705192e-10 -5.05106958172085e-14" />
+              </body>
+              <inertial pos="0.00524966293971752 -0.0154186801158413 -7.66117409488549e-06" mass="0.0269602830555837" fullinertia="2.10682562598391e-06 1.60196617056163e-06 2.52042746114643e-06 -1.998242799693e-07 -1.43267295432048e-09 1.41287919221375e-09" />
+            </body>
+            <body name="ring_pip_slider_link" pos="0.027832203132828 2.77835297963644e-16 -0.015999999999996" quat="-0.499999999999998 -0.5 0.500000000000002 0.5">
+              <joint name="ring_pip_actuator_prismatic_joint" type="slide" axis="0 0 -1" range="0 0.016939021297877634" limited="true" />
+              <geom name="ring_pip_slider_collision_surface" type="mesh" mesh="ring_pip_slider_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              <body name="ring_pip_connecting_rod_link" pos="-3.4694469519536e-18 0 0" quat="0.70654844669613 -0.0280943494547464 0.70654844669613 -0.0280943494547464">
+                <joint name="ring_pip_connecting_rod_pin_joint" type="hinge" axis="0 0 -1" range="-0.07429534541198214 0.6768707947521876" limited="true" />
+                <inertial pos="0.00636004839922163 1.58195770762662e-11 2.99983195645391e-05" mass="0.001049" fullinertia="3.68016435731423e-09 1.47624365805404e-08 1.30896752573347e-08 4.03645752658254e-13 -1.20836567275883e-10 7.34129588066387e-17" />
+                <geom name="ring_pip_connecting_rod_collision_surface" type="mesh" mesh="ring_pip_connecting_rod_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              </body>
+              <inertial pos="1.39138264476162e-05 0.00144685679241668 0.00903688522076558" mass="0.009918" fullinertia="2.7385062096483e-07 2.74333336166882e-07 1.28303109881357e-07 4.38158239793383e-11 4.03103399955698e-10 -4.6337692070358e-09" />
+            </body>
+            <inertial pos="0.0227318090212737 3.58035003958277e-07 -0.0141154286692729" mass="0.0526082002746539" fullinertia="4.35655278885676e-06 9.78213727837221e-06 8.75012471578716e-06 6.96282935245984e-10 1.58220698002465e-06 -5.34658221303111e-10" />
+          </body>
+          <inertial pos="0.00606353857945014 -0.0115110429532895 4.17887726044454e-05" mass="0.0245951648904163" fullinertia="1.3121604115863e-06 1.43494597734069e-06 1.63644008268898e-06 1.09298058697823e-07 2.72472382916775e-09 1.91834107071529e-09" />
+        </body>
+        <body name="ring_mcp_slider_link" pos="-0.0145000153074238 -0.022895584581776 -0.0215374726878859" quat="0.0309535202917115 -0.708952171662067 0.703906362623271 0.0307332155113419">
+          <joint name="ring_mcp_actuator_prismatic_joint" type="slide" axis="0 0 -1" range="0 0.019627778914872839" limited="true" />
+          <geom name="ring_mcp_slider_collision_surface" type="mesh" mesh="ring_mcp_slider_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+          <body name="ring_mcp_connecting_rod_link" pos="3.4694469519536e-18 0 0" quat="0.705718913883126 0.0442810861160903 0.705718913883126 0.0442810861160903">
+            <joint name="ring_mcp_connecting_rod_pin_joint" type="hinge" axis="0 0 -1" range="-0.15331111811461123 0.8833685965899706" limited="true" />
+            <inertial pos="0.00493598822847871 1.45850777144073e-11 3.76583577458998e-05" mass="0.00095" fullinertia="3.53479602928334e-09 9.69305748302286e-09 7.98226321449737e-09 4.06711448401238e-13 -1.1897163661223e-10 6.00668286881737e-17" />
+            <geom name="ring_mcp_connecting_rod_collision_surface" type="mesh" mesh="ring_mcp_connecting_rod_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+          </body>
+          <inertial pos="-5.43653713042485e-06 0.00146792375860895 0.015557718852193" mass="0.018344" fullinertia="1.37513939927008e-06 1.37560975656785e-06 2.38151079733291e-07 5.28662923609697e-11 8.43418728715021e-10 -7.95280516897703e-09" />
+        </body>
+      </body>
+      <body name="little_finger" pos="0.017100000000000001 0.0054999999999999997 0.093138006984000002">
+        <body name="little_mcp_flexion_carrier_link" pos="-0.0035002959033695 -0.0459423661926432 -0.0128113109199494" quat="0.143957079362488 0.157338941129258 0.732011468012107 -0.647054887628944">
+          <joint name="little_mcp_flexion_extension_joint" actuatorfrcrange="-0.6 0.6" type="hinge" axis="0 0 -1" range="0 1.5707963267949" limited="true" frictionloss="0.04258403705392655" />
+          <geom name="little_mcp_flexion_carrier_link_shell" mesh="finger_knuckle_cover_surface" material="shell" pos="-0.00487107234266549 0.00113254325851801 -3.21394863505731e-06" quat="0.690844559740882 -0.150777300269073 -0.690844559740877 -0.150777300269074" class="mp_right_collision" />
+          <geom name="little_mcp_flexion_carrier_collision_surface" type="mesh" mesh="little_mcp_flexion_carrier_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+          <body name="little_proximal_phalanx_link" pos="0.0191509656023071 -0.0197778415530937 -3.21394864965287e-06" quat="0.381885221469347 -0.38188522146935 0.595116524407874 -0.595116524407873">
+            <joint name="little_mcp_abduction_adduction_joint" actuatorfrcrange="-0.344 0.344" type="hinge" axis="0 0 -1" range="-0.3490658503988659 0.3490658503988659" limited="true" armature="0.0001167837" frictionloss="0.028605721033316676" />
+            <geom name="little_proximal_phalanx_link_shell" mesh="proximal_finger_cover_surface" material="shell" pos="-0.008000000000001 -1.65130131790647e-14 -0.0295499999999767" quat="-1.51492507891342e-15 -0.707106781186548 0.707106781186547 -4.37565389331587e-16" class="mp_right_collision" />
+            <geom name="little_proximal_phalanx_link_rubber" mesh="proximal_finger_pad_surface" material="rubber" pos="0.0362389537708776 -0.0308936612415664 -0.0295999999999778" quat="-2.13198742396652e-15 -0.707106781186548 0.707106781186547 -1.1157727856395e-15" class="mp_right_collision" />
+            <geom name="little_proximal_phalanx_stator_case_skin" mesh="index_proximal_phalanx_stator_case_skin" material="metal" pos="-3.33066907387547e-16 -1.63804110249813e-14 -0.0010499999999989" quat="1 -2.86711913269213e-15 1.13207281270333e-15 5.13790967564365e-16" class="mp_right_collision" />
+            <geom name="little_proximal_phalanx_collision_surface" type="mesh" mesh="little_proximal_phalanx_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+            <body name="little_middle_phalanx_link" pos="0.041999999999999 2.9205804441546e-14 -0.028049999999999" quat="-0.435163123686823 -0.435163123686825 0.55734464721851 -0.557344647218511">
+              <joint name="little_pip_flexion_extension_joint" actuatorfrcrange="-0.48 0.48" type="hinge" axis="0 0 -1" range="0 1.5707963267949" limited="true" />
+              <geom name="little_middle_phalanx_link_rubber" mesh="thumb_interphalangeal_pad_surface" material="rubber" pos="-0.00584444101680581 -0.0165748927651957 0.077996844001065" quat="-0.701808975187503 0.0863953838249673 0.701808975187507 0.0863953838249704" class="mp_right_collision" />
+              <geom name="little_middle_phalanx_link_shell" mesh="interphalangeal_cover_surface" material="shell" pos="0.00810069697764529 -0.00202514406316068 2.86561885332048e-14" quat="-0.701808975187503 0.0863953838249673 0.701808975187507 0.0863953838249704" class="mp_right_collision" />
+              <geom name="little_middle_phalanx_stator_case_skin" mesh="thumb_proximal_phalanx_stator_case_skin" material="metal" pos="-3.60128593612785e-15 -5.84601811404184e-16 0.0142716959938181" quat="0.990541935098803 2.32970191301904e-15 -5.28562535804934e-15 0.137210330553933" class="mp_right_collision" />
+              <geom name="little_middle_phalanx_collision_surface" type="mesh" mesh="little_middle_phalanx_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              <body name="little_distal_phalanx_link" pos="-0.0019401927236785 -0.026315122120086 0.00020675515823971" quat="0.999999998140074 -9.18251475751571e-17 -5.60046919912972e-21 6.09905819550074e-05">
+                <joint name="little_dip_flexion_extension_joint" actuatorfrcrange="-0.33 0.33" type="hinge" axis="0 0 -1" range="0 1.5707963267949" limited="true" />
+                <inertial pos="0.00264596040749031 -0.0110494901182569 -0.000213271840813341" mass="0.00428751256796845" fullinertia="2.58541715072033e-07 1.87435712958253e-07 3.0880902378778e-07 -4.15204851655435e-08 1.15255885000049e-10 2.09361396852989e-10" />
+                <geom name="little_distal_phalanx_link_rubber" mesh="fingertip_pad_surface" material="rubber" pos="0.0049909958753942 -0.0139788430176762 -0.00020675515821025" quat="-0.0864381874020883 -0.0864381874020902 -0.701803704577456 -0.701803704577457" class="mp_right_collision" />
+                <geom name="little_distal_phalanx_link_shell" mesh="fingertip_cover_surface" material="shell" pos="0.0049909958753942 -0.0139788430176762 -0.00020675515821025" quat="-0.0864381874020883 -0.0864381874020902 -0.701803704577456 -0.701803704577457" class="mp_right_collision" />
+                <geom name="little_distal_phalanx_collision_surface" type="mesh" mesh="little_distal_phalanx_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              </body>
+              <body name="little_dip_slider_link" pos="0.0083917956205761 -0.01797186049211 0.00020675515823971" quat="0.435163123686822 -0.557344647218511 -0.435163123686823 -0.557344647218513">
+                <joint name="little_dip_actuator_prismatic_joint" type="slide" axis="0 0 -1" range="0 0.012437476671698368" limited="true" />
+                <geom name="little_dip_slider_collision_surface" type="mesh" mesh="little_dip_slider_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+                <body name="little_dip_connecting_rod_link" pos="6.9388939039072e-18 0 0" quat="0.707106778993957 -5.56847551969053e-05 0.707106778993956 -5.56847551969053e-05">
+                  <joint name="little_dip_connecting_rod_pin_joint" type="hinge" axis="0 0 -1" range="-0.028637768610317846 0.771988706066707" limited="true" />
+                  <inertial pos="0.00609033551721057 6.45773353031083e-13 -0.000232338655571588" mass="0.001155" fullinertia="4.91829451223874e-09 1.44853753991541e-08 1.25152360425909e-08 -1.79781284532378e-16 7.41580178706762e-11 -1.15216383259347e-19" />
+                  <geom name="little_dip_connecting_rod_collision_surface" type="mesh" mesh="little_dip_connecting_rod_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+                </body>
+                <inertial pos="-0.000200128962926647 -4.3405418298399e-08 0.00734361192256091" mass="0.005544" fullinertia="1.06004440983572e-07 1.07289078431379e-07 4.82019989764857e-08 -1.47417952575541e-15 2.56950895170059e-10 -6.16244629344238e-14" />
+              </body>
+              <inertial pos="0.00719072804296438 -0.0146146531846424 -7.66117406401853e-06" mass="0.0269602830555837" fullinertia="2.14947628734728e-06 1.55931550919822e-06 2.52042746114639e-06 -1.2875587086124e-07 -1.60262404400175e-09 1.21670685856191e-09" />
+            </body>
+            <body name="little_pip_slider_link" pos="0.027832203132829 2.92264181872468e-14 -0.017049999999996" quat="-0.499999999999998 -0.5 0.500000000000002 0.5">
+              <joint name="little_pip_actuator_prismatic_joint" type="slide" axis="0 0 -1" range="0 0.01693902129787753" limited="true" />
+              <geom name="little_pip_slider_collision_surface" type="mesh" mesh="little_pip_slider_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              <body name="little_pip_connecting_rod_link" pos="-1.3877787807814e-17 0 0" quat="0.70654844669613 -0.0280943494547464 0.70654844669613 -0.0280943494547464">
+                <joint name="little_pip_connecting_rod_pin_joint" type="hinge" axis="0 0 -1" range="-0.07429534541194668 0.6768707947523177" limited="true" />
+                <inertial pos="0.00636004839922514 1.58174578143928e-11 2.9998319592689e-05" mass="0.001049" fullinertia="3.68016435731424e-09 1.47624365805386e-08 1.30896752573329e-08 4.03645751603054e-13 -1.20836567276036e-10 7.34129436344212e-17" />
+                <geom name="little_pip_connecting_rod_collision_surface" type="mesh" mesh="little_pip_connecting_rod_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+              </body>
+              <inertial pos="1.41269655982819e-05 0.00144685831482443 0.00903684079706863" mass="0.009918" fullinertia="2.73856695983849e-07 2.74339389438577e-07 1.28303091248626e-07 4.37068841002721e-11 3.97303809248409e-10 -4.6337654472753e-09" />
+            </body>
+            <inertial pos="0.0227317974960872 4.1488896523505e-07 -0.015165429075371" mass="0.0526082002746539" fullinertia="4.35654704683431e-06 9.78216412088981e-06 8.7501457900861e-06 7.10820019046266e-10 1.58220647116642e-06 -5.33761913463585e-10" />
+          </body>
+          <inertial pos="0.00606353802652405 -0.0115110441605404 4.17887726337237e-05" mass="0.0245951648904163" fullinertia="1.31216027488184e-06 1.43494619331611e-06 1.63644016195997e-06 1.09297142856135e-07 2.72472827373346e-09 1.91835087073098e-09" />
+        </body>
+        <body name="little_mcp_slider_link" pos="-0.0145000153074244 -0.0443918175456674 -0.0261590360141658" quat="0.0430813906863425 -0.708318640090287 0.703277340071204 0.0427747684920405">
+          <joint name="little_mcp_actuator_prismatic_joint" type="slide" axis="0 0 -1" range="0 0.019627778914892195" limited="true" />
+          <geom name="little_mcp_slider_collision_surface" type="mesh" mesh="little_mcp_slider_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+          <body name="little_mcp_connecting_rod_link" pos="0 0 0" quat="0.705718913883097 0.0442810861165491 0.705718913883098 0.044281086116549">
+            <joint name="little_mcp_connecting_rod_pin_joint" type="hinge" axis="0 0 -1" range="-0.1533111181155444 0.8833685965957431" limited="true" />
+            <inertial pos="0.00493598826810393 -1.77220576163291e-12 3.76583577676234e-05" mass="0.00095" fullinertia="3.53445568387182e-09 9.69339805911747e-09 7.98226344518046e-09 6.44921197697195e-14 -1.18971473394613e-10 -7.28915099862614e-18" />
+            <geom name="little_mcp_connecting_rod_collision_surface" type="mesh" mesh="little_mcp_connecting_rod_collision_surface" group="3" contype="0" conaffinity="1073741824" mass="0" rgba=".65 .48 .2 .25" />
+          </body>
+          <inertial pos="-5.4581562343361e-06 0.00146792360478778 0.0155578234682216" mass="0.018344" fullinertia="1.37514971406105e-06 1.37561986402315e-06 2.38151289736453e-07 5.2877957665774e-11 8.43433895301619e-10 -7.95321795269342e-09" />
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="palm_link" body2="thumb_base_proximal_carrier_link" />
+    <exclude body1="palm_link" body2="thumb_metacarpal_link" />
+    <exclude body1="palm_link" body2="index_mcp_flexion_carrier_link" />
+    <exclude body1="palm_link" body2="index_proximal_phalanx_link" />
+    <exclude body1="palm_link" body2="middle_mcp_flexion_carrier_link" />
+    <exclude body1="palm_link" body2="middle_proximal_phalanx_link" />
+    <exclude body1="palm_link" body2="ring_mcp_flexion_carrier_link" />
+    <exclude body1="palm_link" body2="ring_proximal_phalanx_link" />
+    <exclude body1="palm_link" body2="little_mcp_flexion_carrier_link" />
+    <exclude body1="palm_link" body2="little_proximal_phalanx_link" />
+  </contact>
+  <equality>
+    <connect name="index_mcp_closure" body1="index_mcp_connecting_rod_link" body2="index_mcp_flexion_carrier_link" anchor="0.0079999999999995 -6.52672053311138e-17 6.89740956811285e-18" solref=".001 1" solimp=".99 .999 .0001" />
+    <connect name="index_pip_closure" body1="index_pip_connecting_rod_link" body2="index_middle_phalanx_link" anchor="0.0102000000000003 6.46752627093208e-16 -2.4140933488395e-17" solref=".001 1" solimp=".99 .999 .0001" />
+    <connect name="index_dip_closure" body1="index_dip_connecting_rod_link" body2="index_distal_phalanx_link" anchor="0.00860000000000072 -5.16911565045892e-16 6.89740956811284e-18" solref=".001 1" solimp=".99 .999 .0001" />
+    <connect name="middle_mcp_closure" body1="middle_mcp_connecting_rod_link" body2="middle_mcp_flexion_carrier_link" anchor="0.00800000000000075 -3.23524674309968e-16 7.57566942965947e-18" solref=".001 1" solimp=".99 .999 .0001" />
+    <connect name="middle_pip_closure" body1="middle_pip_connecting_rod_link" body2="middle_middle_phalanx_link" anchor="0.0101999999999999 2.05694028287767e-16 -1.28610201945382e-17" solref=".001 1" solimp=".99 .999 .0001" />
+    <connect name="middle_dip_closure" body1="middle_dip_connecting_rod_link" body2="middle_distal_phalanx_link" anchor="0.00859999999999988 4.84045976580659e-16 6.41018182509647e-18" solref=".001 1" solimp=".99 .999 .0001" />
+    <connect name="ring_mcp_closure" body1="ring_mcp_connecting_rod_link" body2="ring_mcp_flexion_carrier_link" anchor="0.00800000000004173 7.57118387395576e-17 3.45615649445903e-18" solref=".001 1" solimp=".99 .999 .0001" />
+    <connect name="ring_pip_closure" body1="ring_pip_connecting_rod_link" body2="ring_middle_phalanx_link" anchor="0.0101999999999997 -9.22223171911303e-16 8.98600688559349e-17" solref=".001 1" solimp=".99 .999 .0001" />
+    <connect name="ring_dip_closure" body1="ring_dip_connecting_rod_link" body2="ring_distal_phalanx_link" anchor="0.00859999999999894 -2.89632032805382e-16 1.03684694833771e-17" solref=".001 1" solimp=".99 .999 .0001" />
+    <connect name="little_mcp_closure" body1="little_mcp_connecting_rod_link" body2="little_mcp_flexion_carrier_link" anchor="0.00799999999999987 -3.0266590048522e-16 -2.75502760945027e-17" solref=".001 1" solimp=".99 .999 .0001" />
+    <connect name="little_pip_closure" body1="little_pip_connecting_rod_link" body2="little_middle_phalanx_link" anchor="0.0101999999999995 -8.5951721352314e-16 0" solref=".001 1" solimp=".99 .999 .0001" />
+    <connect name="little_dip_closure" body1="little_dip_connecting_rod_link" body2="little_distal_phalanx_link" anchor="0.00860000000000008 -1.00764527436476e-16 -2.0662707070877e-17" solref=".001 1" solimp=".99 .999 .0001" />
+    <connect name="thumb_mcp_closure" body1="thumb_mcp_connecting_rod_link" body2="thumb_proximal_phalanx_link" anchor="0.0101999999999996 5.48762588559476e-17 -2.67490826003064e-16" solref=".001 1" solimp=".99 .999 .0001" />
+    <connect name="thumb_ip_closure" body1="thumb_ip_connecting_rod_link" body2="thumb_distal_phalanx_link" anchor="0.00859999999999967 -4.98368341261865e-16 1.54550255023992e-16" solref=".001 1" solimp=".99 .999 .0001" />
+  </equality>
+  <actuator>
+    <position name="right_thumb_rota_block_servo" joint="thumb_base_proximal_rotation_joint" gear="1" kp="10.0" kv="0.133069104702188" inheritrange="1" />
+    <position name="right_thumb_rotaback2_servo" joint="thumb_base_distal_rotation_joint" gear="1" kp="10.0" kv="0.1115969730805975" inheritrange="1" />
+    <position name="right_thumb_MCP_servo" joint="thumb_mcp_flexion_extension_joint" gear="1" kp="8.093511448534482" kv="0.13495400742894426" inheritrange="1" />
+    <position name="right_thumb_PIP_servo" joint="thumb_ip_flexion_extension_joint" gear="1" kp="0.2" kv="0.003897815748921943" inheritrange="1" />
+    <position name="right_index_MCP_servo" joint="index_mcp_flexion_extension_joint" gear="1" kp="1.8956223160514125" kv="0.032133467805572746" inheritrange="1" />
+    <position name="right_index_swing_servo" joint="index_mcp_abduction_adduction_joint" gear="1" kp="4.746962513967015" kv="0.03934168480558808" inheritrange="1" />
+    <position name="right_index_PIP_servo" joint="index_pip_flexion_extension_joint" gear="1" kp="0.7197487497468836" kv="0.005139378366479353" inheritrange="1" />
+    <position name="right_index_DIP_servo" joint="index_dip_flexion_extension_joint" gear="1" kp="2.0" kv="0.023920006779982097" inheritrange="1" />
+    <position name="right_mid_MCP_servo" joint="middle_mcp_flexion_extension_joint" gear="1" kp="1.8091394778608885" kv="0.032555311244399296" inheritrange="1" />
+    <position name="right_mid_swing_servo" joint="middle_mcp_abduction_adduction_joint" gear="1" kp="10.0" kv="0.043680470617572985" inheritrange="1" />
+    <position name="right_mid_PIP_servo" joint="middle_pip_flexion_extension_joint" gear="1" kp="0.5830566635252848" kv="0.01176056868281549" inheritrange="1" />
+    <position name="right_mid_DIP_servo" joint="middle_dip_flexion_extension_joint" gear="1" kp="2.0" kv="0.02388641663944279" inheritrange="1" />
+    <position name="right_ring_MCP_servo" joint="ring_mcp_flexion_extension_joint" gear="1" kp="1.9469024994478337" kv="0.03548172650384332" inheritrange="1" />
+    <position name="right_ring_swing_servo" joint="ring_mcp_abduction_adduction_joint" gear="1" kp="4.247021081770919" kv="0.04158768966853873" inheritrange="1" />
+    <position name="right_ring_PIP_servo" joint="ring_pip_flexion_extension_joint" gear="1" kp="1.1953145181231275" kv="0.012403063735453404" inheritrange="1" />
+    <position name="right_ring_DIP_servo" joint="ring_dip_flexion_extension_joint" gear="1" kp="2.0" kv="0.023920006782959392" inheritrange="1" />
+    <position name="right_pinky_MCP_servo" joint="little_mcp_flexion_extension_joint" gear="1" kp="2.169665460647455" kv="0.038601989465256475" inheritrange="1" />
+    <position name="right_pinky_swing_servo" joint="little_mcp_abduction_adduction_joint" gear="1" kp="8.82874914927023" kv="0.051795503712415786" inheritrange="1" />
+    <position name="right_pinky_PIP_servo" joint="little_pip_flexion_extension_joint" gear="1" kp="2.0" kv="0.026953000467101165" inheritrange="1" />
+    <position name="right_pinky_DIP_servo" joint="little_dip_flexion_extension_joint" gear="1" kp="2.0" kv="0.023690435217101898" inheritrange="1" />
+  </actuator>
+  <sensor>
+    <jointpos name="thumb_base_proximal_rotation_joint_pos" joint="thumb_base_proximal_rotation_joint" />
+    <jointvel name="thumb_base_proximal_rotation_joint_vel" joint="thumb_base_proximal_rotation_joint" />
+    <jointpos name="thumb_base_distal_rotation_joint_pos" joint="thumb_base_distal_rotation_joint" />
+    <jointvel name="thumb_base_distal_rotation_joint_vel" joint="thumb_base_distal_rotation_joint" />
+    <jointpos name="thumb_mcp_flexion_extension_joint_pos" joint="thumb_mcp_flexion_extension_joint" />
+    <jointvel name="thumb_mcp_flexion_extension_joint_vel" joint="thumb_mcp_flexion_extension_joint" />
+    <jointpos name="thumb_ip_flexion_extension_joint_pos" joint="thumb_ip_flexion_extension_joint" />
+    <jointvel name="thumb_ip_flexion_extension_joint_vel" joint="thumb_ip_flexion_extension_joint" />
+    <jointpos name="index_mcp_flexion_extension_joint_pos" joint="index_mcp_flexion_extension_joint" />
+    <jointvel name="index_mcp_flexion_extension_joint_vel" joint="index_mcp_flexion_extension_joint" />
+    <jointpos name="index_mcp_abduction_adduction_joint_pos" joint="index_mcp_abduction_adduction_joint" />
+    <jointvel name="index_mcp_abduction_adduction_joint_vel" joint="index_mcp_abduction_adduction_joint" />
+    <jointpos name="index_pip_flexion_extension_joint_pos" joint="index_pip_flexion_extension_joint" />
+    <jointvel name="index_pip_flexion_extension_joint_vel" joint="index_pip_flexion_extension_joint" />
+    <jointpos name="index_dip_flexion_extension_joint_pos" joint="index_dip_flexion_extension_joint" />
+    <jointvel name="index_dip_flexion_extension_joint_vel" joint="index_dip_flexion_extension_joint" />
+    <jointpos name="middle_mcp_flexion_extension_joint_pos" joint="middle_mcp_flexion_extension_joint" />
+    <jointvel name="middle_mcp_flexion_extension_joint_vel" joint="middle_mcp_flexion_extension_joint" />
+    <jointpos name="middle_mcp_abduction_adduction_joint_pos" joint="middle_mcp_abduction_adduction_joint" />
+    <jointvel name="middle_mcp_abduction_adduction_joint_vel" joint="middle_mcp_abduction_adduction_joint" />
+    <jointpos name="middle_pip_flexion_extension_joint_pos" joint="middle_pip_flexion_extension_joint" />
+    <jointvel name="middle_pip_flexion_extension_joint_vel" joint="middle_pip_flexion_extension_joint" />
+    <jointpos name="middle_dip_flexion_extension_joint_pos" joint="middle_dip_flexion_extension_joint" />
+    <jointvel name="middle_dip_flexion_extension_joint_vel" joint="middle_dip_flexion_extension_joint" />
+    <jointpos name="ring_mcp_flexion_extension_joint_pos" joint="ring_mcp_flexion_extension_joint" />
+    <jointvel name="ring_mcp_flexion_extension_joint_vel" joint="ring_mcp_flexion_extension_joint" />
+    <jointpos name="ring_mcp_abduction_adduction_joint_pos" joint="ring_mcp_abduction_adduction_joint" />
+    <jointvel name="ring_mcp_abduction_adduction_joint_vel" joint="ring_mcp_abduction_adduction_joint" />
+    <jointpos name="ring_pip_flexion_extension_joint_pos" joint="ring_pip_flexion_extension_joint" />
+    <jointvel name="ring_pip_flexion_extension_joint_vel" joint="ring_pip_flexion_extension_joint" />
+    <jointpos name="ring_dip_flexion_extension_joint_pos" joint="ring_dip_flexion_extension_joint" />
+    <jointvel name="ring_dip_flexion_extension_joint_vel" joint="ring_dip_flexion_extension_joint" />
+    <jointpos name="little_mcp_flexion_extension_joint_pos" joint="little_mcp_flexion_extension_joint" />
+    <jointvel name="little_mcp_flexion_extension_joint_vel" joint="little_mcp_flexion_extension_joint" />
+    <jointpos name="little_mcp_abduction_adduction_joint_pos" joint="little_mcp_abduction_adduction_joint" />
+    <jointvel name="little_mcp_abduction_adduction_joint_vel" joint="little_mcp_abduction_adduction_joint" />
+    <jointpos name="little_pip_flexion_extension_joint_pos" joint="little_pip_flexion_extension_joint" />
+    <jointvel name="little_pip_flexion_extension_joint_vel" joint="little_pip_flexion_extension_joint" />
+    <jointpos name="little_dip_flexion_extension_joint_pos" joint="little_dip_flexion_extension_joint" />
+    <jointvel name="little_dip_flexion_extension_joint_vel" joint="little_dip_flexion_extension_joint" />
+  </sensor>
+  <keyframe>
+    <key name="cad_saved" qpos="0.50094797962266 0.166158965465174 0 0.00876984729608749 7.0237459964475306e-05 -0.00200370836750188 0 3.50956691077164e-17 0 0 0 0 0 -4.58103270553856e-17 0 6.51313300464669e-17 0 -2.6672017519417e-17 0 0 0 0 0 0 0 1.62828325116167e-17 0 2.64676273354784e-17 0 0 0 0 0 -9.16206541108222e-17 0 -4.884849753485e-17 0 5.31693131253395e-17 0 0 0 0 0 -1.50349572245048e-48 0 8.14141625580833e-17 0 1.07100927315778e-16" />
+  </keyframe>
+</mujoco>

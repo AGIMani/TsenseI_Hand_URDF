@@ -1,0 +1,183 @@
+# v1.2: v1.1 landmark coordinates rebound to the v1.2 model.
+schema_version: 1
+source_skeleton: mediapipe_hands_21
+model_format: urdf
+model_path: ../right/urdf/hand.urdf
+model_sha256: f9f95a7fbfebe879113e0f9705628cd5748e2ddb755a1fd8aa2007a164627e72
+hand_side: right
+unit: meter
+base_frame: palm_link
+frame_type: link
+palm_origin: wrist_flange
+geometry_reference: {annotation_commit: 60ca0b61121e299bc397dcbc18a35d063a863439,
+  annotation_path_at_commit: models/A3.2/shell/A3.2_1204/urdf/robot_keypoints_21_right.yaml,
+  annotation_sha256: 4f98f218f63c28c21ca36a5e66e17560d79c239205553dc17807b9435022e132}
+keypoints:
+- id: 0
+  source_name: Wrist
+  semantic: wrist
+  finger: palm
+  type: root
+  frame: palm_link
+  local_xyz: [0.0, 0.0, 0.0]
+  weight: 0.5
+- id: 1
+  source_name: ThumbCMC
+  semantic: cmc
+  finger: thumb
+  type: joint_proxy
+  frame: thumb_metacarpal_link
+  local_xyz: [0.0, 0.0, -0.0139356479]
+  weight: 0.7
+- id: 2
+  source_name: ThumbMCP
+  semantic: mcp
+  finger: thumb
+  type: joint_proxy
+  frame: thumb_proximal_phalanx_link
+  local_xyz: [0.0, 0.0, -0.0142709815]
+  weight: 1.0
+- id: 3
+  source_name: ThumbIP
+  semantic: ip
+  finger: thumb
+  type: joint_proxy
+  frame: thumb_distal_phalanx_link
+  local_xyz: [0.0, 0.0, -0.0222423102]
+  weight: 1.0
+- id: 4
+  source_name: ThumbTip
+  semantic: tip
+  finger: thumb
+  type: fingertip
+  frame: thumb_distal_phalanx_link
+  local_xyz: [-0.0023598131, -0.0287088418, -0.0222423102]
+  weight: 2.0
+- id: 5
+  source_name: IndexMCP
+  semantic: mcp
+  finger: index
+  type: joint_proxy
+  frame: index_proximal_phalanx_link
+  local_xyz: [-0.01, -4.371e-07, -0.0246]
+  weight: 1.0
+- id: 6
+  source_name: IndexPIP
+  semantic: pip
+  finger: index
+  type: joint_proxy
+  frame: index_middle_phalanx_link
+  local_xyz: [0.0, 0.0, 0.0]
+  weight: 1.0
+- id: 7
+  source_name: IndexDIP
+  semantic: dip
+  finger: index
+  type: joint_proxy
+  frame: index_distal_phalanx_link
+  local_xyz: [0.0, 0.0, 0.0]
+  weight: 1.0
+- id: 8
+  source_name: IndexTip
+  semantic: tip
+  finger: index
+  type: fingertip
+  frame: index_distal_phalanx_link
+  local_xyz: [0.0027796332, -0.0286712392, 0.0]
+  weight: 2.0
+- id: 9
+  source_name: MiddleMCP
+  semantic: mcp
+  finger: middle
+  type: joint_proxy
+  frame: middle_proximal_phalanx_link
+  local_xyz: [-0.01, -4.371e-07, -0.0229]
+  weight: 1.0
+- id: 10
+  source_name: MiddlePIP
+  semantic: pip
+  finger: middle
+  type: joint_proxy
+  frame: middle_middle_phalanx_link
+  local_xyz: [0.0, 0.0, 0.0]
+  weight: 1.0
+- id: 11
+  source_name: MiddleDIP
+  semantic: dip
+  finger: middle
+  type: joint_proxy
+  frame: middle_distal_phalanx_link
+  local_xyz: [0.0, 0.0, 0.0]
+  weight: 1.0
+- id: 12
+  source_name: MiddleTip
+  semantic: tip
+  finger: middle
+  type: fingertip
+  frame: middle_distal_phalanx_link
+  local_xyz: [0.0027796332, -0.0286712392, 0.0]
+  weight: 2.0
+- id: 13
+  source_name: RingMCP
+  semantic: mcp
+  finger: ring
+  type: joint_proxy
+  frame: ring_proximal_phalanx_link
+  local_xyz: [-0.01, -4.371e-07, -0.0246]
+  weight: 1.0
+- id: 14
+  source_name: RingPIP
+  semantic: pip
+  finger: ring
+  type: joint_proxy
+  frame: ring_middle_phalanx_link
+  local_xyz: [0.0, 0.0, 0.0]
+  weight: 1.0
+- id: 15
+  source_name: RingDIP
+  semantic: dip
+  finger: ring
+  type: joint_proxy
+  frame: ring_distal_phalanx_link
+  local_xyz: [0.0, 0.0, 0.0]
+  weight: 1.0
+- id: 16
+  source_name: RingTip
+  semantic: tip
+  finger: ring
+  type: fingertip
+  frame: ring_distal_phalanx_link
+  local_xyz: [0.0027796332, -0.0286712392, 0.0]
+  weight: 2.0
+- id: 17
+  source_name: PinkyMCP
+  semantic: mcp
+  finger: little
+  type: joint_proxy
+  frame: little_proximal_phalanx_link
+  local_xyz: [-0.01, -4.371e-07, -0.02565]
+  weight: 1.0
+- id: 18
+  source_name: PinkyPIP
+  semantic: pip
+  finger: little
+  type: joint_proxy
+  frame: little_middle_phalanx_link
+  local_xyz: [0.0, 0.0, 0.0]
+  weight: 1.0
+- id: 19
+  source_name: PinkyDIP
+  semantic: dip
+  finger: little
+  type: joint_proxy
+  frame: little_distal_phalanx_link
+  local_xyz: [0.0, 0.0, -0.0002067551]
+  weight: 1.0
+- id: 20
+  source_name: PinkyTip
+  semantic: tip
+  finger: little
+  type: fingertip
+  frame: little_distal_phalanx_link
+  local_xyz: [0.0027773788, -0.0286714576, -0.0002067552]
+  weight: 2.0
